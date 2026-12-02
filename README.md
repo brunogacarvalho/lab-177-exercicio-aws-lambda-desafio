@@ -1,4 +1,4 @@
-# Lab 177 - Exercício do AWS Lambda (Desafio)
+# Lab 15 - Lab 177 - Exercício do AWS Lambda (Desafio)
 
 Documentação do laboratório prático **Exercício do AWS Lambda (Desafio)**, realizado durante o programa **AWS re/Start** em parceria com a **Escola da Nuvem**.
 
